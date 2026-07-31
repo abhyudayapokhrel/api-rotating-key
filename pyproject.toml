@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keyrotator"
+version = "0.1.0"
+description = "In-memory API key rotation for Python applications"
+requires-python = ">=3.14"
+license = {text = "MIT"}
